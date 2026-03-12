@@ -1,0 +1,39 @@
+# Environnement virtuel Python
+env/
+venv/
+ENV/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de base de données
+db.sqlite3
+*.sqlite3
+
+# Fichiers générés par Django
+*.log
+local_settings.py
+
+# Dossiers media (images uploadées par les utilisateurs)
+media/
+
+# Fichiers statiques compilés
+staticfiles/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.swp
+*.swo
+
+# Variables d'environnement
+.env
